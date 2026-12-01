@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Цитрус қабығынан биоыдырайтын пленка</title>
+<meta name="description" content="Апельсин, мандарин және лимон қабығынан алынған пектин негізіндегі биоыдырайтын қаптама жобасы.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Қайталанатын цитрус суреттері -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="orange" viewBox="0 0 100 100">
+    <circle cx="50" cy="54" r="40" fill="#F28C28"/><circle cx="38" cy="42" r="14" fill="#FF9F1C" opacity=".7"/>
+    <path d="M50 16c2-9 10-12 18-10-3 8-9 12-18 10z" fill="#6B8E23"/><circle cx="50" cy="16" r="3" fill="#4d6a17"/>
+  </symbol>
+  <symbol id="mandarin" viewBox="0 0 100 100">
+    <ellipse cx="50" cy="58" rx="42" ry="35" fill="#FF9F1C"/><ellipse cx="38" cy="46" rx="14" ry="9" fill="#FFB84D" opacity=".8"/>
+    <path d="M50 24c-2-8-10-11-17-9 3 8 9 11 17 9z" fill="#6B8E23"/><circle cx="50" cy="24" r="3" fill="#4d6a17"/>
+  </symbol>
+  <symbol id="lemon" viewBox="0 0 100 100">
+    <path d="M8 52c0-8 6-10 10-12 8-18 24-24 38-20 14 4 22 18 24 28 6 2 12 4 12 8s-6 6-12 8c-2 10-10 24-24 28-14 4-30-2-38-20-4-2-10-6-10-12z" fill="#FFD84D"/>
+    <path d="M30 40c6-10 16-14 26-12" stroke="#FFF1A6" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M52 20c4-8 12-10 18-6-4 6-10 8-18 6z" fill="#6B8E23"/>
+  </symbol>
+  <symbol id="slice" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="#F28C28"/><circle cx="50" cy="50" r="40" fill="#FFF8E8"/><circle cx="50" cy="50" r="36" fill="#FFB84D"/>
+    <g stroke="#FFF8E8" stroke-width="3"><path d="M50 14v72M14 50h72M24 24l52 52M76 24L24 76"/></g><circle cx="50" cy="50" r="5" fill="#FFF8E8"/>
+  </symbol>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#home"><svg><use href="#slice"/></svg><span>CitrusFilm</span></a>
+  <button class="burger" id="burger" aria-label="Мәзірді ашу" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="#home">Басты бет</a>
+    <a href="#overview">Жоба туралы</a>
+    <a href="#materials">Шикізат</a>
+    <a href="#equipment">Жабдықтар</a>
+    <a href="#technology">Технология</a>
+    <a href="#testing">Пленка және сынақ</a>
+    <a href="#economics">Экономика</a>
+    <a href="#conclusion">Қорытынды</a>
+  </nav>
+</header>
+
+<main>
+<!-- 1. БАСТЫ БЕТ -->
+<section class="hero" id="home">
+  <svg class="fruit f1"><use href="#orange"/></svg>
+  <svg class="fruit f2"><use href="#lemon"/></svg>
+  <svg class="fruit f3"><use href="#mandarin"/></svg>
+  <svg class="fruit f4"><use href="#slice"/></svg>
+  <svg class="fruit f5"><use href="#lemon"/></svg>
+  <div class="hero-in">
+    <p class="chip">Экология және биотехнология</p>
+    <h1>Цитрус қабығынан <span>биоыдырайтын</span> пленка</h1>
+    <p class="sub">Мандарин, апельсин және лимон қалдықтарын экологиялық қаптамаға айналдырамыз.</p>
+    <p class="lead">Жоба цитрус қабығынан пектин алып, оның негізінде глицерині бар жұқа биопленка дайындауды және оның қаптама ретінде жарамдылығын бағалауды мақсат етеді.</p>
+    <div class="btns"><a class="btn" href="#overview">Жобамен танысу</a><a class="btn ghost" href="#technology">Біздің технология</a></div>
+  </div>
+  <ul class="stats">
+    <li><b data-count="20">0</b><span>г кептірілген қабық</span></li>
+    <li><b data-count="400">0</b><span>мл дистилденген су</span></li>
+    <li><b>pH <i data-count="2">0</i></b><span>экстракция ортасы</span></li>
+    <li><b data-count="60">0</b><span>минут қыздыру</span></li>
+    <li><b>24–48</b><span>сағат — пектин алу</span></li>
+  </ul>
+</section>
+
+<!-- 2. ЖОБА ТУРАЛЫ -->
+<section id="overview">
+  <div class="wrap">
+    <h2>Жобаның болжамы</h2>
+    <p class="intro">Ғылыми бағыт: экология және биотехнология. Зерттеу нысаны: апельсин, лимон және мандарин қабықтары. Зерттеу пәні: цитрус қабығынан алынатын пектин және оның негізінде жасалған биоыдырайтын пленка.</p>
+    <div class="grid g3">
+      <article class="card reveal"><h3>Негізгі идея</h3><p>Цитрус қабығынан пектин бөліп алып, одан жұқа пленка дайындау. Пектиннің табиғи полимерлік қасиеттері пленка қабатын түзеді, ал глицерин иілгіштікті реттейді.</p></article>
+      <article class="card reveal"><h3>Неге цитрус қабығы?</h3><p>Қабықта пектин бар және ол сумен тұтқыр ерітінді түзеді. Негізгі шикізат — жеміс қабығын тегін жинауға болады, яғни қалдық екінші реттік шикізатқа айналады.</p></article>
+      <article class="card reveal"><h3>Пектин мөлшері өзгереді</h3><p>Ол жемістің түріне, сортына, пісу дәрежесіне және өңдеу әдісіне байланысты. Сондықтан әртүрлі цитрус қабықтарын салыстыру — зерттеудің маңызды бөлігі.</p></article>
+    </div>
+    <blockquote class="hyp reveal"><svg><use href="#lemon"/></svg><div><h3>Зерттеу болжамы</h3><p>Егер цитрус қабығынан алынған пектинге қажетті мөлшерде пластификатор қосылса, онда белгілі бір беріктік пен иілгіштікке ие биоыдырайтын пленка алуға болады.</p></div></blockquote>
+    <div class="split">
+      <div class="card reveal"><h3>Зерттеудің мақсаты</h3><p>Цитрус қабығынан пектин алып, оның негізінде биоыдырайтын қаптама пленкасын әзірлеу, пектин мен пластификатор құрамының материал қасиеттеріне әсерін эксперименттік жолмен анықтау және материалды экологиялық қаптама ретінде қолдану мүмкіндігін бағалау.</p></div>
+      <div class="card reveal"><h3>Зерттеу міндеттері</h3>
+        <ol class="tasks">
+          <li>Биоыдырайтын қаптама материалдары туралы әдебиеттерді талдау.</li>
+          <li>Цитрус қабығының химиялық құрамы мен пектин қасиеттерін зерттеу.</li>
+          <li>Пектинді бөліп алу әдісін тәжірибеде қолдану.</li>
+          <li>Пленка дайындаудың тиімді құрамын анықтау.</li>
+          <li>Глицериннің иілгіштік пен беріктікке әсерін зерттеу.</li>
+          <li>Қалыңдығын, созылуға төзімділігін, иілгіштігін және суға тұрақтылығын бағалау.</li>
+          <li>Топырақтағы ыдырау ерекшеліктерін бақылау.</li>
+          <li>Қазақстандағы және шетелдегі өндіріс бағыттарын салыстыру.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. ШИКІЗАТ -->
+<section id="materials" class="tint">
+  <div class="wrap">
+    <h2>Шикізат және материалдар</h2>
+    <p class="intro">Қабықтар алдымен жуылады, ұсақталады және кептіріледі, содан кейін пектин бөліп алынады.</p>
+    <div class="grid g3 fruits">
+      <article class="card fcard reveal"><svg><use href="#orange"/></svg><h3>Апельсин қабығы</h3><p>Пектин алынатын цитрус шикізатының бірі.</p></article>
+      <article class="card fcard reveal"><svg><use href="#mandarin"/></svg><h3>Мандарин қабығы</h3><p>Салыстырмалы зерттеуге алынатын екінші қабық түрі.</p></article>
+      <article class="card fcard reveal"><svg><use href="#lemon"/></svg><h3>Лимон қабығы</h3><p>Үшінші қабық түрі; пектин мөлшері басқалардан өзгеше болуы мүмкін.</p></article>
+    </div>
+    <div class="table-wrap reveal">
+      <table>
+        <thead><tr><th>Шикізат немесе зат</th><th>Қажетті мөлшері</th><th>Міндеті</th></tr></thead>
+        <tbody>
+          <tr><td>Кептірілген цитрус қабығы</td><td>20 г</td><td>Пектиннің көзі</td></tr>
+          <tr><td>Дистилденген су</td><td>400 мл</td><td>Пектинді ерітуге арналған орта</td></tr>
+          <tr><td>Лимон қышқылы</td><td>pH 2-ге жеткізуге жететін мөлшер</td><td>Қышқылдық орта түзеді</td></tr>
+          <tr><td>95% этил спирті</td><td>Сүзінді көлемінің 2 есесі</td><td>Пектинді тұнбаға түсіреді</td></tr>
+          <tr><td>Алынған құрғақ пектин</td><td>Нақты өлшенеді</td><td>Пленканың негізгі қабатын түзеді</td></tr>
+          <tr><td>Глицерин</td><td>0–1 г, үлгіге қарай</td><td>Иілгіштікті арттыратын пластификатор</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 4. ЖАБДЫҚТАР -->
+<section id="equipment">
+  <div class="wrap">
+    <h2>Зертханалық жабдықтар</h2>
+    <p class="intro">Әр құрал атауының астындағы сілтеме арқылы толығырақ оқуға болады.</p>
+    <div class="grid g4" id="eq-grid">
+      <article class="card eq reveal"><div class="ic">⚖️</div><h3>Талдау таразысы</h3><a href="https://en.wikipedia.org/wiki/Analytical_balance" target="_blank" rel="noopener">Wikipedia-да оқу</a><p>Қабық пен пектин массасын өлшейді. Талдау таразылары массаны әдетте миллиграмның оннан бір үлесіне дейін көрсете алады.</p></article>
+      <article class="card eq reveal"><div class="ic">🧲</div><h3>Магнитті араластырғыш (қыздырғышпен)</h3><a href="https://en.wikipedia.org/wiki/Magnetic_stirrer" target="_blank" rel="noopener">Wikipedia-да оқу</a><p>Айналатын магнит өрісі ыдыс ішіндегі магнитті таяқшаны айналдырады, сондықтан қоспа үздіксіз араласып отырады.</p></article>
+      <article class="card eq reveal"><div class="ic">🧪</div><h3>pH-метр</h3><a href="https://en.wikipedia.org/wiki/PH_meter" target="_blank" rel="noopener">Wikipedia-да оқу</a><p>Ерітіндінің pH мәнін өлшейді. pH шкаласы логарифмдік: бір бірлік айырмашылық сутек иондары белсенділігінің он есе өзгеруін білдіреді.</p></article>
+      <article class="card eq reveal"><div class="ic">🥛</div><h3>Химиялық стақандар мен цилиндрлер</h3><a href="https://en.wikipedia.org/wiki/Graduated_cylinder" target="_blank" rel="noopener">Wikipedia-да оқу</a><p>Көлемді өлшеу үшін қолданылады. Өлшеуіш цилиндр көлемді стақанға қарағанда дәлірек көрсетеді.</p></article>
+      <article class="card eq reveal"><div class="ic">🫗</div><h3>Сүзгі және сүзгі қағазы</h3><a href="https://en.wikipedia.org/wiki/Filter_paper" target="_blank" rel="noopener">Wikipedia-да оқу</a><p>Қатты қабық бөлшектерін сұйықтан ажыратады. Сүзгіден өткен пектині бар сұйықтық сүзінді деп аталады.</p></article>
+      <article class="card eq reveal"><div class="ic">🔥</div><h3>Кептіру шкафы</h3><a href="https://en.wikipedia.org/wiki/Laboratory_oven" target="_blank" rel="noopener">Wikipedia-да оқу</a><p>Тұрақты температураны ұстап тұрады. Біз қабықты 50–60 °C, пектинді 45–50 °C, пленканы 40–45 °C температурада кептіреміз.</p></article>
+      <article class="card eq reveal"><div class="ic">🥣</div><h3>Петри табақшасы / силикон қалып</h3><a href="https://en.wikipedia.org/wiki/Petri_dish" target="_blank" rel="noopener">Wikipedia-да оқу</a><p>Ерітіндіні жайпақ құйып, біркелкі пленка алуға арналған. Петри табақшасы ғалым Юлиус Петридің атымен аталады, ол 1887 жылы сипатталған.</p></article>
+      <article class="card eq reveal"><div class="ic">📏</div><h3>Штангенциркуль</h3><a href="https://en.wikipedia.org/wiki/Calipers" target="_blank" rel="noopener">Wikipedia-да оқу</a><p>Пленканың қалыңдығын миллиметрмен өлшейді. Нониус шкаласы XVII ғасырдағы Пьер Вернье есімімен байланысты.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. ТЕХНОЛОГИЯ -->
+<section id="technology" class="tint">
+  <div class="wrap">
+    <h2>Өндіру технологиясы</h2>
+    <p class="intro">Процесс екі бөліктен тұрады: алдымен қабықтан пектин алынады, содан кейін пектиннен пленка жасалады.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-tab="t1" role="tab">Пектинді бөліп алу</button>
+      <button class="tab" data-tab="t2" role="tab">Пленка дайындау</button>
+    </div>
+
+    <ol class="timeline panel on" id="t1">
+      <li><h3>Шикізатты дайындау</h3><p>Қабықтарды жинап, ағын сумен жуады, ұсақ бөліктерге кеседі. Кептіру шкафында 50–60 °C температурада 12–24 сағат немесе тұрақты массаға дейін кептіріп, ұнтақтайды.</p></li>
+      <li><h3>Қышқылдық ерітінді дайындау</h3><p>20 г қабық ұнтағына 400 мл дистилденген су қосады, лимон қышқылымен pH шамамен 2-ге жеткізіп, араластырады (10–15 минут).</p></li>
+      <li><h3>Пектинді экстракциялау</h3><p>Қоспаны үздіксіз араластыра отырып, 80–85 °C температурада шамамен 60 минут қыздырады. Ерімейтін пектиндік заттардың бір бөлігі ерітіндіге өтеді.</p></li>
+      <li><h3>Салқындату және сүзу</h3><p>Қоспа бөлме температурасына дейін салқындатылады, сүзгі қағазы немесе дәке арқылы өткізіледі, пектині бар сүзінді бөлек жиналады (15–20 минут).</p></li>
+      <li><h3>Пектинді тұндыру</h3><p>Сүзіндіге көлемінен екі есе көп 95% этил спиртін баяу қосады. Қоспаны шамамен 4 °C температурада 3–12 сағат ұстайды, пектин гель тәрізді немесе талшықты тұнба болып бөлінеді.</p></li>
+      <li><h3>Бөліп алу және кептіру</h3><p>Тұнба сүзгі арқылы бөлініп, 70–75% этил спиртімен жуылады, 45–50 °C температурада тұрақты массаға дейін кептіріледі (шамамен 8–12 сағат), ұнтақталып, жабық ыдыста сақталады.</p></li>
+    </ol>
+
+    <div class="panel" id="t2">
+      <div class="recipe reveal">
+        <h3>Бастапқы құрам</h3>
+        <ul><li><b>2 г</b> құрғақ пектин</li><li><b>100 мл</b> дистилденген су</li><li><b>0,5 г</b> глицерин</li></ul>
+        <p>Бұл — бастапқы тәжірибелік рецептура. Қоспаның тұтқырлығы мен пленка сапасына қарай құрам тәжірибе жүзінде түзетіледі.</p>
+      </div>
+      <ol class="timeline">
+        <li><h3>Суды құю</h3><p>100 мл дистилденген суды химиялық стақанға құяды.</p></li>
+        <li><h3>Пектинді қосу</h3><p>2 г құрғақ пектинді біртіндеп қосады.</p></li>
+        <li><h3>Қыздыру</h3><p>Араластыра отырып, 70–80 °C температурада 10–15 минут қыздырады.</p></li>
+        <li><h3>Глицерин қосу</h3><p>0,5 г глицерин қосып, тағы 5 минут араластырады.</p></li>
+        <li><h3>Қалыпқа құю</h3><p>Дайын ерітіндіні Петри табақшасына немесе силикон қалыпқа құяды.</p></li>
+        <li><h3>Кептіру</h3><p>Кептіру шкафында 40–45 °C температурада шамамен 24–48 сағат кептіреді.</p></li>
+        <li><h3>Пленканы ажырату</h3><p>Дайын пленканы қалыптан абайлап ажыратады. Нәтижесінде пектин мен глицерин негізінде жұқа биопленка үлгісі алынады.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 6. ПЛЕНКА ЖӘНЕ СЫНАҚ -->
+<section id="testing">
+  <div class="wrap">
+    <h2>Пленка және сынақ</h2>
+    <p class="intro">Дайын пленканың сапасын анықтау үшін бес негізгі сынақ жүргізіледі. Өлшеу нәтижелері әзірге алынған жоқ, тәжірибе аяқталған соң осында қосылады.</p>
+    <div class="grid g3">
+      <article class="card test reveal"><h3>Қалыңдығын өлшеу</h3><p class="tool">Құрал: штангенциркуль</p><p>Анықталатыны: қалыңдығы, мм.</p><span class="tbd">Нәтиже қосылады</span></article>
+      <article class="card test reveal"><h3>Иілгіштік</h3><p class="tool">Әдіс: қолмен бүгу</p><p>Анықталатыны: жарылуы, сынуы.</p><span class="tbd">Сынақ жүргізіледі</span></article>
+      <article class="card test reveal"><h3>Беріктік</h3><p class="tool">Құрал: жүк және қысқыш</p><p>Анықталатыны: үзілуге төзімділігі.</p><span class="tbd">Сынақ жүргізіледі</span></article>
+      <article class="card test reveal"><h3>Суға төзімділік</h3><p class="tool">Құрал: су, стақан, таразы</p><p>Анықталатыны: масса мен пішін өзгерісі.</p><span class="tbd">Сынақ жүргізіледі</span></article>
+      <article class="card test reveal"><h3>Биоыдырау</h3><p class="tool">Құрал: топырақ, ыдыс, таразы</p><p>Анықталатыны: масса және сыртқы өзгерістер. Бірнеше күндік бақылау жеткіліксіз, ұзақ бақылап, қажет болса бақылау үлгісімен салыстыру керек.</p><span class="tbd">Бақылау жоспарланған</span></article>
+    </div>
+
+    <h3 class="sub-h">Глицериннің әсерін салыстыру: үш үлгі</h3>
+    <div class="samples">
+      <button class="sample on" data-g="0"><b>А</b><span>0 г глицерин</span></button>
+      <button class="sample" data-g="0.5"><b>B</b><span>0,5 г глицерин</span></button>
+      <button class="sample" data-g="1"><b>C</b><span>1 г глицерин</span></button>
+    </div>
+    <div class="sample-out" id="sample-out" aria-live="polite"></div>
+    <p class="note">Әр үлгі: 2 г пектин + 100 мл су + көрсетілген глицерин. Үш үлгінің қасиеттерін салыстырып, қай құрамның тиімді екені анықталады.</p>
+  </div>
+</section>
+
+<!-- 7. ЭКОНОМИКА -->
+<section id="economics" class="tint">
+  <div class="wrap">
+    <h2>Экономикалық есеп</h2>
+    <p class="intro">Шағын партияға арналған зертханалық тәжірибенің шамамен шығыны.</p>
+    <div class="split">
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>Шығын түрі</th><th>Шамамен құны</th></tr></thead>
+          <tbody>
+            <tr><td>Цитрус қабығы</td><td>0 ₸</td></tr>
+            <tr><td>Лимон қышқылы</td><td>10 ₸</td></tr>
+            <tr><td>Дистилденген су</td><td>100 ₸</td></tr>
+            <tr><td>Глицерин</td><td>20 ₸</td></tr>
+            <tr><td>Этил спирті</td><td>500–700 ₸</td></tr>
+            <tr><td>Сүзгі қағазы, қолғап және ұсақ материалдар</td><td>500 ₸</td></tr>
+            <tr><td>Электр энергиясы</td><td>200–300 ₸</td></tr>
+            <tr class="total"><td>Жалпы</td><td>1 330–1 630 ₸</td></tr>
+            <tr class="tbd-row"><td>Құрал-жабдықты сатып алу</td><td>есепке кірмейді</td></tr>
+            <tr class="tbd-row"><td>Дайын пленканың өзіндік құны</td><td>есептеледі (өлшеуден кейін)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card reveal">
+        <h3>Шығындардың жоғарғы шегі, ₸</h3>
+        <div class="bars" id="bars">
+          <div class="bar" data-v="0" data-l="0"><span>Цитрус қабығы</span><i></i><em>0</em></div>
+          <div class="bar" data-v="10" data-l="10"><span>Лимон қышқылы</span><i></i><em>10</em></div>
+          <div class="bar" data-v="100" data-l="100"><span>Су</span><i></i><em>100</em></div>
+          <div class="bar" data-v="20" data-l="20"><span>Глицерин</span><i></i><em>20</em></div>
+          <div class="bar" data-v="700" data-l="500–700"><span>Этил спирті</span><i></i><em>500–700</em></div>
+          <div class="bar" data-v="500" data-l="500"><span>Ұсақ материалдар</span><i></i><em>500</em></div>
+          <div class="bar" data-v="300" data-l="200–300"><span>Электр</span><i></i><em>200–300</em></div>
+        </div>
+      </div>
+    </div>
+    <p class="note reveal">Мысал баға (Алматы жеткізушілері): лимон қышқылы шамамен 750 ₸/кг, дистилденген су 155 ₸/л, техникалық этил спирті 95% шамамен 630 ₸/л, глицерин 1 200 ₸/кг. Нақты баға көлемге және реагент сапасына байланысты. 1 330–1 630 ₸ — дайын қаптаманың өндірістік өзіндік құны емес.</p>
+    <div class="grid g2">
+      <article class="card reveal"><h3>Экономикалық артықшылықтар</h3><ul class="tick"><li>Негізгі шикізат — жеміс қабығын тегін жинауға болады.</li><li>Қажетті материалдардың бір бөлігі аз мөлшерде жұмсалады.</li><li>Қайта қолданылатын зертханалық құралдар қосымша шығынды азайтады.</li><li>Өндіріс көлемі артса, шикізатқа кететін шығын төмен болуы мүмкін.</li></ul></article>
+      <article class="card reveal"><h3>Өзіндік құнды қалай есептейміз</h3><p>Алынған пектин массасын, дайын пленка санын және барлық шығынды өлшеу керек. Бұл деректер тәжірибеден кейін осында қосылады.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 8. ҚОРЫТЫНДЫ -->
+<section id="conclusion" class="final">
+  <div class="wrap">
+    <h2>Қорытынды</h2>
+    <p class="intro">Цитрус қабығын қайта өңдеу арқылы биоыдырайтын қаптама материалын әзірлеу мүмкіндігі қарастырылады. Пектиннің табиғи полимерлік қасиеттері жұқа пленка дайындауға мүмкіндік береді, ал глицерин иілгіштікті реттейді.</p>
+    <ul class="grid g3 res">
+      <li class="card reveal">Цитрус қабығын екінші реттік шикізат ретінде пайдалану жолы қарастырылады.</li>
+      <li class="card reveal">Пектин негізінде биоыдырайтын пленка алу технологиясы әзірленеді.</li>
+      <li class="card reveal">Әртүрлі құрамдағы үлгілердің қасиеттері салыстырылады.</li>
+      <li class="card reveal">Физика-механикалық көрсеткіштер бағаланады.</li>
+      <li class="card reveal">Экологиялық қаптама ретінде қолданылу мүмкіндігі анықталады.</li>
+    </ul>
+    <p class="big reveal">Цитрус жемістерінің қалдықтары тек тұрмыстық қоқыс емес. Оларды қайта өңдеп, экологиялық маңызы бар жаңа материалдар алуға болатын табиғи ресурс.</p>
+    <div class="final-art" aria-hidden="true"><svg><use href="#orange"/></svg><svg><use href="#slice"/></svg><svg><use href="#lemon"/></svg><svg><use href="#mandarin"/></svg></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><b>Жеміс қалдықтарынан биоыдырайтын қаптама жасау</b></p>
+  <p>Орындаған: Сарсенбаева Акмаржан, Саябек Айжан, Рысбек Перизат, Абылай Айзере</p>
+  <p>Топ: БТ-1.1 26к · MIETU · Алматы 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
